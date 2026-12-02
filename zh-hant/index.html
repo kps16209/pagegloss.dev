@@ -58,16 +58,17 @@
     <div class="demo" aria-label="按住的字和它的意思，就像在 iPad 上顯示的一樣">
       <div class="book" lang="en">
         <span class="ch">Chapter XIV · Recapitulation and Conclusion</span>
-        There is <span class="held">grandeur<span class="finger"></span></span> in this view of life, with its several powers, having been originally breathed into a few forms or into one; and that, whilst this planet has gone cycling on according to the fixed law of gravity, from so simple a beginning endless forms most beautiful and most wonderful have been, and are being, evolved.
+        <span class="sent">There is <span class="held">grandeur<span class="finger"></span></span> in this view of life, with its several powers, having been originally breathed into a few forms or into one;</span> and that, whilst this planet has gone cycling on according to the fixed law of gravity, from so simple a beginning endless forms most beautiful and most wonderful have been, and are being, evolved.
       </div>
       <div class="panel">
         <div class="grip"></div>
-        <div class="ptitle"><b lang="en">grandeur</b><span class="ipa">/ˈɡrændʒər/</span></div>
+        <div class="ptitle" data-view="word"><b lang="en">grandeur</b><span class="ipa">/ˈɡrændʒər/</span></div>
+        <div class="ptitle" data-view="sentence" hidden><b>整句翻譯</b></div>
         <div class="psub">第 487 頁 · 已辨識文字</div>
         <div class="lang"><span>英文 → 繁體中文</span><span aria-hidden="true">⌄</span></div>
         <div class="ready">在此 iPad 上 · 可離線使用</div>
-        <div class="segc"><span class="on">單字</span><span>整句</span></div>
-        <div class="tr"><small>翻譯</small><div class="out">宏偉</div></div>
+        <div class="segc" role="group" aria-label="翻譯範圍"><button type="button" data-scope="word" aria-pressed="true">單字</button><button type="button" data-scope="sentence" aria-pressed="false">整句</button></div>
+        <div class="tr" aria-live="polite"><small>翻譯</small><div class="out" lang="zh-Hant" data-view="word">宏偉</div><div class="out" lang="zh-Hant" data-view="sentence" hidden>這種生命觀何等宏偉：生命連同它的種種力量，最初被注入少數幾種形態，或僅僅一種形態之中。</div></div>
         <div class="acts"><span>拷貝翻譯</span><span>儲存</span><span>標示重點</span><span>備註</span></div>
       </div>
     </div>
@@ -79,7 +80,7 @@
     <div><b>真正的書，真正的 PDF</b><span>沒有防拷保護的 PDF、EPUB 和 AZW3。</span></div>
     <div><b>書頁照片</b><span>照片、掃描件和相機。文字在 iPad 上辨識。</span></div>
     <div><b>離線翻譯</b><span>Apple 支援的語言，下載後即可使用。</span></div>
-    <div><b>想用的話，也可用自己的金鑰</b><span>Google、OpenAI、Gemini 或 DeepSeek。</span></div>
+    <div><b>想用的話，也可用自己的金鑰</b><span>Google、OpenAI、Gemini、Claude、DeepSeek、Qwen 等。</span></div>
   </section>
 
   <section class="sect" id="how">
@@ -96,7 +97,7 @@
       <div class="tile">
         <span class="num">01 · 語境中的意思</span>
         <h3>整句翻譯，還有解釋</h3>
-        <p>輕點一下就能翻譯整句。在支援的 iPad 上，Apple Intelligence 會在 iPad 上解釋這句話的意思。</p>
+        <p>輕點一下就能翻譯整句。在支援的 iPad 上，Apple Intelligence 會在 iPad 上解釋這句話的意思；長句會分成幾部分，在可滑動翻閱的卡片上逐一解釋。</p>
         <div class="shot crop"><img src="/images/sentence.gif" alt="按住 grandeur 一字，接著「整句」把句子翻譯成日文，並附上 Apple Intelligence 的簡短解釋。" loading="lazy" width="720" height="594"></div>
       </div>
 
@@ -116,7 +117,7 @@
           <div class="pad">
             <span class="num">03 · 你的術語</span>
             <h3>選定一次意思，整份文件通用</h3>
-            <p>在經濟學讀物裡，「mature」的意思是「到期」。固定這個意思後，之後每次查詢都會先顯示它；「翻譯頁面」和 AI 服務也會依照它翻譯。你的術語列表可以匯出到 Anki 或試算表，也可以在頁面上加底線標出。</p>
+            <p>在經濟學讀物裡，「mature」的意思是「到期」。固定這個意思後，之後每次查詢都會先顯示它；「翻譯頁面」和 AI 服務也會依照它翻譯。你的術語列表可以匯出到 Anki 或試算表，也可以在頁面上加底線標出。你也可以把一個字的譯文用小字釘在這個字的正上方，電子書、PDF 和訂閱源文章裡都可以。</p>
           </div>
           <div class="shot"><img src="/images/terms.gif" alt="按住 mature 一字；在「更多」中選擇「在此文件中使用這個意思」，開啟一張意思為「到期」的卡片，按下「固定」後，面板會先顯示「你的術語」。" loading="lazy" width="720" height="532"></div>
         </div>
@@ -125,9 +126,9 @@
       <div class="tile wide">
         <div class="row tall">
           <div class="pad">
-            <span class="num">04 · 雙語頁面</span>
-            <h3>原文下面，就是你的語言</h3>
-            <p>打開雙語檢視，整頁的譯文就會出現在原文下方或旁邊。輕點一個段落，兩邊會同時亮起，讓你不會找不到讀到哪裡。</p>
+            <span class="num">04 · 對照頁</span>
+            <h3>你的語言，版面和原文一樣</h3>
+            <p>「翻譯頁面」會把整頁譯文顯示在原文下方或旁邊；輕點一個段落，兩邊會同時亮起。在 PDF 中，對照頁會保留原文的版面，掃描件、照片、手寫和直排頁面也一樣。用「匯出 › 譯文副本」，就能把整份 PDF 以你的語言儲存下來。</p>
           </div>
           <div class="shot"><img src="/images/bilingual.gif" alt="一頁掃描件下方出現這一頁的日文譯文；讓頁面可選取後，輕點一個段落，原頁和日文譯文中的這一段會同時亮起。" loading="lazy" width="480" height="602"></div>
         </div>
@@ -147,6 +148,15 @@
 
     <h3 class="also">還有這些</h3>
     <div class="tiles">
+      <div class="tile wide">
+        <div class="row">
+          <div class="pad">
+            <h3>你關注的網站的文章</h3>
+            <p>加入你常讀網站的訂閱源，iPad 會取得它，並在同一個閱讀器裡打開每篇文章：按住字詞、整句翻譯、標示重點和筆記都能照常使用，還能把整篇文章翻譯在旁邊的一欄裡。文章可以儲存到資料庫，「拷貝引文」會附上標題、網站和日期。中間沒有我們的伺服器。</p>
+          </div>
+          <div class="svc" aria-label="訂閱源文章中"><span class="on">按住字詞</span><span>整句</span><span>翻譯整篇文章</span><span>標示重點和筆記</span><span>儲存到資料庫</span><span>拷貝引文</span></div>
+        </div>
+      </div>
       <div class="tile third">
         <h3>在頁面上做標記</h3>
         <p>標示重點、底線、刪除線，顏色由你決定。打字的筆記和 Apple Pencil 手寫的筆記，都在同一頁上。</p>
@@ -160,10 +170,10 @@
       <div class="tile third">
         <h3>用你喜歡的方式翻譯</h3>
         <p>在 iPad 上使用 Apple 支援的語言，或用你自己的金鑰。任何內容離開 iPad 之前，Pagegloss 都會先讓你看到將要傳送的內容。</p>
-        <div class="svc"><span class="on">Apple · 在此 iPad 上</span><span>Google</span><span>OpenAI</span><span>Gemini</span><span>DeepSeek</span></div>
+        <div class="svc"><span class="on">Apple · 在此 iPad 上</span><span>Google</span><span>OpenAI</span><span>Gemini</span><span>Claude</span><span>DeepSeek</span><span>Qwen</span><span>Kimi</span><span>GLM</span><span>Mistral</span></div>
       </div>
     </div>
-    <div class="chips extras" aria-label="更多功能"><span>捷徑和 Siri</span><span>選單列和鍵盤快速鍵</span><span>單字的發音和朗讀</span><span>淺色和深色閱讀主題</span><span>資料夾和最愛</span><span>匯出筆記和標示重點</span></div>
+    <div class="chips extras" aria-label="更多功能"><span>捷徑和 Siri</span><span>選單列和鍵盤快速鍵</span><span>單字的發音和朗讀</span><span>淺色和深色閱讀主題</span><span>資料夾和最愛</span><span>用 Face ID 鎖定資料夾</span><span>捲頁和疊放滑入翻頁效果</span><span>直排日文和中文，包括注音</span><span>旋轉、裁切、複製和刪除 PDF 頁面</span><span>匯出筆記和標示重點</span></div>
 
     <div class="langs">
       <div>
@@ -178,12 +188,12 @@
     <div class="privacy-card">
       <div>
         <h2>從設計開始，就重視隱私。</h2>
-        <p>無需帳號，沒有廣告，沒有分析，不追蹤。你的書和筆記永遠不會離開 iPad。如果你開啟線上服務，只有你選取的文字會用你自己的金鑰，從 iPad 直接傳送給該服務。</p>
+        <p>無需帳號，沒有廣告，沒有分析，不追蹤。你的書和筆記都留在 iPad 上。如果你開啟線上服務，只有你要求翻譯的文字會用你自己的金鑰，從 iPad 直接傳送給該服務。</p>
         <p style="margin-top:16px"><a href="/zh-hant/privacy/">閱讀隱私權政策 →</a></p>
       </div>
       <ul class="flow">
         <li><span class="ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="2.5" width="12" height="15" rx="2"/><path d="M8 15h4"/></svg></span><div><b>你的文件留在這裡</b><span>在 iPad 上的 App 裡。刪除 App，文件也會一併消失。</span></div></li>
-        <li><span class="ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 10h12M12 6l4 4-4 4"/></svg></span><div><b>只有選取的文字可能離開</b><span>而且只會從 iPad 直接傳送到你開啟的服務。</span></div></li>
+        <li><span class="ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 10h12M12 6l4 4-4 4"/></svg></span><div><b>只有你傳送的文字可能離開</b><span>而且只會從 iPad 直接傳送到你開啟的服務。</span></div></li>
         <li><span class="ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="9" width="12" height="8" rx="2"/><path d="M7 9V6.5a3 3 0 0 1 6 0V9"/></svg></span><div><b>金鑰存放在鑰匙圈</b><span>你的 API 金鑰由 iPadOS 儲存，只會傳送給該服務。</span></div></li>
         <li><span class="ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M5.5 5.5l9 9"/></svg></span><div><b>不用註冊任何東西</b><span>沒有帳號，沒有分析，中間也沒有我們的伺服器。</span></div></li>
       </ul>

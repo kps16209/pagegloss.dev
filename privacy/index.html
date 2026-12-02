@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pagegloss Privacy Policy</title>
-<meta name="description" content="Pagegloss has no account, no ads, no analytics and no tracking. What stays on your iPad, and what leaves it only if you choose.">
+<meta name="description" content="Pagegloss has no account, no ads, no analytics and no tracking. What stays on your iPad, and what leaves it only if you choose, and what Feeds asks of the sites you follow.">
 <meta name="theme-color" content="#1d5d52">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="/images/icon-48.png" type="image/png" sizes="48x48">
@@ -46,37 +46,42 @@
 
 <main class="doc">
   <h1>Privacy Policy</h1>
-  <p class="lede">Effective 16 October 2026</p>
+  <p class="lede">Effective 3 December 2026</p>
 
   <div class="short">
-    <p><strong>The short version.</strong> Pagegloss has no account, no ads, no analytics and no tracking. The developer does not receive your documents, pictures, notes, highlights, saved words or the words you look up.</p>
+    <p><strong>The short version.</strong> Pagegloss has no account, no ads, no analytics and no tracking. The developer does not receive your documents, pictures, notes, highlights, saved words or the words you look up, unless you send them in a feedback email yourself.</p>
   </div>
 
   <h2>What stays on your iPad</h2>
-  <p>Your documents, pictures, notes (typed and handwritten), highlights, bookmarks, saved words, reading positions and settings are stored on your iPad only. Any API key you add is stored in the iPad’s Keychain. Deleting the app deletes this data.</p>
+  <p>Your documents, pictures, notes (typed and handwritten), highlights, bookmarks, saved words, saved quotes, document terms, reading positions, settings, your feeds and their articles, saved articles and your sign-ins to sites are stored on your iPad only, and so is the index that library search uses. Any API key you add is stored in the iPad’s Keychain. Deleting the app deletes this data.</p>
 
   <h2>What runs on your iPad</h2>
-  <p>Apple’s translation, the iPad’s own dictionaries, pronunciations, text recognition in pictures and scans, reading your handwriting, Apple Intelligence explanations where your iPad offers them, and read-aloud all run on the device. Nothing is sent anywhere for these.</p>
+  <p>Apple’s translation, the iPad’s own dictionaries, pronunciations, text recognition in pictures and scans, reading your handwriting, Apple Intelligence explanations where your iPad offers them, library search, Shortcuts and read-aloud all run on the device. Nothing is sent anywhere for these. If you lock a folder, iPadOS checks your Face ID or passcode; Pagegloss only learns whether it matched.</p>
 
   <h2>The camera and Photos</h2>
   <p>Pagegloss uses the camera only when you choose Scan with Camera, to take pictures of pages, and opens only the pictures you choose from Photos or Files. They stay on your iPad.</p>
 
   <h2>What can leave your iPad, and only if you choose it</h2>
   <ul>
-    <li><strong>An online translation service that you choose.</strong> If you pick one, such as Google, OpenAI, Gemini or DeepSeek, the text you select, the sentence or paragraph around it and your language choices are sent directly from your iPad to that service, using your own key. They do not pass through any server of ours. The service handles that text under its own privacy policy and may keep it for a time. You are asked to allow this for each service before anything is sent, and you can turn it off at any time. Your documents, notes and highlights are never sent.</li>
-    <li><strong>An online text recognition service that you choose.</strong> By default, text is read on your iPad. If you choose an online service in Settings › OCR service, such as Google Cloud Vision, Azure AI Vision, Mistral, Anthropic Claude, Gemini or OpenAI, a picture of the box you asked it to read, and only that box, is sent directly from your iPad to that service, using your own key, and only when you ask. You are asked to allow this for each service first.</li>
+    <li><strong>An online translation service that you choose.</strong> If you pick one, such as Google, OpenAI, Gemini, Claude, DeepSeek or Qwen, or a service you set up yourself at your own address, Pagegloss sends it directly from your iPad, using your own key: for a word or a selection, the text you select, the sentence or paragraph around it and your language choices; for Translate page, the paragraphs of the page on screen, one page at a time; for Export › Translated copy, the text of every page of that PDF, one page at a time, except pages already translated; to an AI service (not Google), also the meanings you pinned as document terms that appear in that text, and your own translation prompt if you wrote one. This does not pass through any server of ours. The service handles the text under its own privacy policy and may keep it for a time. You are asked to allow this for each service before anything is sent, and you can turn it off at any time. Your notes, highlights and saved words are never sent, and no document file is ever uploaded.</li>
+    <li><strong>An online text recognition service that you choose.</strong> By default, text is read on your iPad. If you choose an online service in Settings › OCR service, such as Google Cloud Vision, Azure AI Vision, Mistral, Anthropic Claude, Gemini, OpenAI or Alibaba Qwen, a picture of the box you asked it to read, and only that box, is sent directly from your iPad to that service, using your own key, and only when you ask. You are asked to allow this for each service first. Pictures you import, camera scans and scanned PDF pages, which Pagegloss reads by itself, are read on your iPad, unless you choose Alibaba Qwen there: Qwen then reads pictures of whole scanned PDF pages too.</li>
     <li><strong>A connection test.</strong> “Test connection” sends one fixed example sentence, and “Test reading” sends one small picture of the words “Pagegloss reads boxes”, made on your iPad.</li>
+    <li><strong>Feedback you send.</strong> Settings › Send feedback writes an email to support@pagegloss.dev from your own email app, or shares it through another app you choose. It holds your message and the details shown on that page before you send it: the app version, iPadOS version, iPad model, interface language, translation languages and the name of your translation service. Apple’s crash reports are attached only if you turn that on. Nothing is sent until you send it yourself.</li>
     <li><strong>Links you tap.</strong> Tapping a web address, phone number or email address in a picture opens it in the app you would normally use for it.</li>
   </ul>
 
-  <h2>Purchases</h2>
-  <p>If you buy an unlock in the app, Apple handles the payment. We do not see your payment details.</p>
+  <h2>Feeds</h2>
+  <p>Feeds lets you follow the sites you choose and read their articles in Pagegloss. Your feed list, the articles it brings in, your marks and notes, and any sign-ins stay on your iPad.</p>
+  <p>Pagegloss has no server that fetches a feed or an article. Your iPad contacts each site directly, as a web browser does, so a site you follow can see your iPad’s internet address and the name and version of the app: when your iPad checks its feed (when you open Feeds, when you refresh, and in the background about once an hour at most), when a Feeds page shows a picture the feed names or the site’s own icon (for the icon, Pagegloss reads the start of the site’s front page, at most once a week), and when you open one of its articles. If Show full article is on for a feed, opening one of its articles also loads that article’s page from the site, which sees that visit as it would from a browser. When you near the end of an article, the next article in the same list, if it is on the same site, may be loaded ahead on your iPad, and is discarded unless you move to it. Article pages are never loaded in the background. An interactive chart or a video player in an article loads from its own address when you reach it, and a video plays only when you tap it.</p>
+  <p>If you sign in to a site from Feeds, you do it on that site’s own page inside Pagegloss. Pagegloss does not see or store your password. The site’s cookies and website data are kept in a store that only Feeds uses; <em>Signed-in sites</em>, in the ··· menu on the Feeds page, lists the sites that kept data there and signs you out of them, which removes it.</p>
+  <p>Articles are cleaned before they are shown: scripts, frames, forms and tracking pictures are removed, and pictures load without cookies, only from the article’s own site, the picture host its page names as its own, or the address the feed itself gives. A picture or an article page at an address on your local network is loaded only for a feed you added from your local network. Saving an article to your library keeps a copy on your iPad with your marks and notes; it is never uploaded, and Pagegloss does not export it as a file. Share sends the article’s link and your own notes, not the article’s text.</p>
+  <p>A sentence you ask to translate or explain, or a whole article you ask to translate, goes to the service you chose, as described above. If you turn on Translate titles for a feed, the titles on screen in its list are translated with that service, and so are the headlines on the Today row; each goes once and the translation is kept on your iPad. With Apple’s translation, nothing leaves your iPad for any of this.</p>
 
   <h2>Children</h2>
   <p>Pagegloss is a reading tool and is not directed at children under 13.</p>
 
   <h2>Your choices</h2>
-  <p>You can remove a saved key or turn off an online service in Settings, delete individual documents and notes, or delete the app to remove everything.</p>
+  <p>You can remove a saved key or turn off an online service in Settings, sign out of sites in Feeds, delete individual documents, feeds and notes, or delete the app to remove everything.</p>
 
   <h2>Changes</h2>
   <p>If this policy changes, the new version will be posted at this address with a new effective date.</p>

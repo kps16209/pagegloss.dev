@@ -58,16 +58,17 @@
     <div class="demo" aria-label="長押しした単語とその意味。iPad での表示例">
       <div class="book" lang="en">
         <span class="ch">Chapter XIV · Recapitulation and Conclusion</span>
-        There is <span class="held">grandeur<span class="finger"></span></span> in this view of life, with its several powers, having been originally breathed into a few forms or into one; and that, whilst this planet has gone cycling on according to the fixed law of gravity, from so simple a beginning endless forms most beautiful and most wonderful have been, and are being, evolved.
+        <span class="sent">There is <span class="held">grandeur<span class="finger"></span></span> in this view of life, with its several powers, having been originally breathed into a few forms or into one;</span> and that, whilst this planet has gone cycling on according to the fixed law of gravity, from so simple a beginning endless forms most beautiful and most wonderful have been, and are being, evolved.
       </div>
       <div class="panel">
         <div class="grip"></div>
-        <div class="ptitle"><b lang="en">grandeur</b><span class="ipa">/ˈɡrændʒər/</span></div>
+        <div class="ptitle" data-view="word"><b lang="en">grandeur</b><span class="ipa">/ˈɡrændʒər/</span></div>
+        <div class="ptitle" data-view="sentence" hidden><b>文の翻訳</b></div>
         <div class="psub">487ページ · 認識したテキスト</div>
         <div class="lang"><span>英語 → 日本語</span><span aria-hidden="true">⌄</span></div>
         <div class="ready">このiPad上 · オフラインで使用できます</div>
-        <div class="segc"><span class="on">単語</span><span>文全体</span></div>
-        <div class="tr"><small>翻訳</small><div class="out">壮大さ</div></div>
+        <div class="segc" role="group" aria-label="翻訳する範囲"><button type="button" data-scope="word" aria-pressed="true">単語</button><button type="button" data-scope="sentence" aria-pressed="false">文全体</button></div>
+        <div class="tr" aria-live="polite"><small>翻訳</small><div class="out" lang="ja" data-view="word">壮大さ</div><div class="out" lang="ja" data-view="sentence" hidden>このような生命観には壮大さがある。生命は、そのいくつもの力とともに、最初はわずかな形態か、ただ一つの形態に吹き込まれたのだ。</div></div>
         <div class="acts"><span>翻訳をコピー</span><span>保存</span><span>ハイライト</span><span>メモ</span></div>
       </div>
     </div>
@@ -79,7 +80,7 @@
     <div><b>本物の本、本物の PDF</b><span>コピー保護のない PDF、EPUB、AZW3 に対応。</span></div>
     <div><b>ページの写真</b><span>写真、スキャン、カメラ。テキストは iPad 上で読み取ります。</span></div>
     <div><b>オフライン翻訳</b><span>Apple の対応言語なら、一度ダウンロードするだけ。</span></div>
-    <div><b>お好みで、自分のキーも</b><span>Google、OpenAI、Gemini、DeepSeek。</span></div>
+    <div><b>お好みで、自分のキーも</b><span>Google、OpenAI、Gemini、Claude、DeepSeek、Qwen など。</span></div>
   </section>
 
   <section class="sect" id="how">
@@ -96,7 +97,7 @@
       <div class="tile">
         <span class="num">01 · 文脈の中の意味</span>
         <h3>文全体を、説明つきで</h3>
-        <p>ワンタップで文全体を翻訳。対応する iPad では、Apple Intelligence がその意味を iPad 上で説明します。</p>
+        <p>ワンタップで文全体を翻訳。対応する iPad では、Apple Intelligence がその意味を iPad 上で説明します。長い文は、スワイプでめくるカードで一部分ずつ説明します。</p>
         <div class="shot crop"><img src="/images/sentence.gif" alt="単語 grandeur を長押ししてから「文全体」を選ぶと、文が日本語に翻訳され、Apple Intelligence による短い説明が表示されます。" loading="lazy" width="720" height="594"></div>
       </div>
 
@@ -116,7 +117,7 @@
           <div class="pad">
             <span class="num">03 · あなたの用語</span>
             <h3>意味を一度選べば、書類全体で使われる</h3>
-            <p>経済学の文献では、“mature” は「満期になる」という意味です。その意味を固定すると、以降の検索では必ずそれが最初に表示され、「ページを翻訳」や AI サービスもそれに従います。用語リストは Anki やスプレッドシートに書き出せ、ページ上で下線を引いて表示することもできます。</p>
+            <p>経済学の文献では、“mature” は「満期になる」という意味です。その意味を固定すると、以降の検索では必ずそれが最初に表示され、「ページを翻訳」や AI サービスもそれに従います。用語リストは Anki やスプレッドシートに書き出せ、ページ上で下線を引いて表示することもできます。単語の訳を、その単語のすぐ上に小さな文字でピン留めすることもできます。電子書籍、PDF、フィードの記事で使えます。</p>
           </div>
           <div class="shot"><img src="/images/terms.gif" alt="単語 mature を長押しし、「その他」から「この書類でこの意味を使う」を選ぶと、意味「到期」のカードが開きます。「固定」すると、パネルの先頭に「あなたの用語」が表示されます。" loading="lazy" width="720" height="532"></div>
         </div>
@@ -126,8 +127,8 @@
         <div class="row tall">
           <div class="pad">
             <span class="num">04 · 対訳ページ</span>
-            <h3>原文の下に、あなたの言語で</h3>
-            <p>対訳表示を開くと、ページ全体の翻訳が原文の下か横に表示されます。段落をタップすると両側で同時にハイライトされるので、どこを読んでいたか見失いません。</p>
+            <h3>原文と同じレイアウトで、あなたの言語に</h3>
+            <p>「ページを翻訳」で、ページ全体の翻訳が原文の下か横に表示され、段落をタップすると両側で同時にハイライトされます。PDF では、対訳ページが原文のレイアウトをそのまま保ちます。スキャン、写真、手書き、縦書きのページでも同じです。「書き出す › 翻訳版」で、PDF 全体をあなたの言語で保存できます。</p>
           </div>
           <div class="shot"><img src="/images/bilingual.gif" alt="スキャンページの下にこのページの日本語訳が表示されます。ページを選択可能にしてから段落をタップすると、ページと日本語訳の両方でその段落がハイライトされます。" loading="lazy" width="480" height="602"></div>
         </div>
@@ -147,6 +148,15 @@
 
     <h3 class="also">そのほかにも</h3>
     <div class="tiles">
+      <div class="tile wide">
+        <div class="row">
+          <div class="pad">
+            <h3>フォローしているサイトの記事も</h3>
+            <p>読んでいるサイトのフィードを追加すると、iPad がそれを取得し、記事を同じリーダーで開きます。単語の長押し、「文全体」、ハイライトやメモがそのまま使え、記事全体を横の列に翻訳することもできます。記事はライブラリに保存でき、「引用をコピー」はタイトル、サイト名、日付を添えます。間に私たちのサーバーはありません。</p>
+          </div>
+          <div class="svc" aria-label="フィードの記事で"><span class="on">単語を長押し</span><span>文全体</span><span>記事全体を翻訳</span><span>ハイライトとメモ</span><span>ライブラリに保存</span><span>引用をコピー</span></div>
+        </div>
+      </div>
       <div class="tile third">
         <h3>ページに書き込む</h3>
         <p>ハイライト、下線、取り消し線を好きな色で。キーボードで入力したメモも、Apple Pencil で書いたメモも、同じページに。</p>
@@ -160,10 +170,10 @@
       <div class="tile third">
         <h3>好きな方法で翻訳</h3>
         <p>Apple の対応言語なら iPad 上で、または自分のキーで。iPad から何かが送信される前に、Pagegloss は送信される内容を表示します。</p>
-        <div class="svc"><span class="on">Apple · このiPad上</span><span>Google</span><span>OpenAI</span><span>Gemini</span><span>DeepSeek</span></div>
+        <div class="svc"><span class="on">Apple · このiPad上</span><span>Google</span><span>OpenAI</span><span>Gemini</span><span>Claude</span><span>DeepSeek</span><span>Qwen</span><span>Kimi</span><span>GLM</span><span>Mistral</span></div>
       </div>
     </div>
-    <div class="chips extras" aria-label="そのほかの機能"><span>ショートカットと Siri</span><span>メニューバーとキーボードショートカット</span><span>単語の発音と読み上げ</span><span>ライトとダークの読書テーマ</span><span>フォルダとお気に入り</span><span>メモとハイライトの書き出し</span></div>
+    <div class="chips extras" aria-label="そのほかの機能"><span>ショートカットと Siri</span><span>メニューバーとキーボードショートカット</span><span>単語の発音と読み上げ</span><span>ライトとダークの読書テーマ</span><span>フォルダとお気に入り</span><span>フォルダを Face ID でロック</span><span>「ページめくり」と「重ねてスライド」のページ送り</span><span>縦書きの日本語と中国語、ルビつき</span><span>PDF ページの回転、トリミング、複製、削除</span><span>メモとハイライトの書き出し</span></div>
 
     <div class="langs">
       <div>
@@ -178,12 +188,12 @@
     <div class="privacy-card">
       <div>
         <h2>設計から、プライバシーを第一に。</h2>
-        <p>アカウントなし、広告なし、分析なし、トラッキングなし。あなたの本やメモが iPad の外に出ることはありません。オンラインサービスをオンにした場合も、選択したテキストだけが、あなた自身のキーで iPad からそのサービスへ直接送られます。</p>
+        <p>アカウントなし、広告なし、分析なし、トラッキングなし。あなたの本やメモは iPad の中にとどまります。オンラインサービスをオンにした場合も、翻訳を頼んだテキストだけが、あなた自身のキーで iPad からそのサービスへ直接送られます。</p>
         <p style="margin-top:16px"><a href="/ja/privacy/">プライバシーポリシーを読む →</a></p>
       </div>
       <ul class="flow">
         <li><span class="ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="2.5" width="12" height="15" rx="2"/><path d="M8 15h4"/></svg></span><div><b>書類はここにとどまります</b><span>iPad 上の、アプリの中に。アプリを削除すると、書類も消えます。</span></div></li>
-        <li><span class="ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 10h12M12 6l4 4-4 4"/></svg></span><div><b>外に出るのは選択したテキストだけ</b><span>それも、あなたがオンにしたサービスへ、iPad から直接。</span></div></li>
+        <li><span class="ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 10h12M12 6l4 4-4 4"/></svg></span><div><b>外に出るのは送ると決めたテキストだけ</b><span>それも、あなたがオンにしたサービスへ、iPad から直接。</span></div></li>
         <li><span class="ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="9" width="12" height="8" rx="2"/><path d="M7 9V6.5a3 3 0 0 1 6 0V9"/></svg></span><div><b>キーはキーチェーンに</b><span>API キーは iPadOS が保管し、そのサービスにだけ送られます。</span></div></li>
         <li><span class="ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M5.5 5.5l9 9"/></svg></span><div><b>登録は何も必要ありません</b><span>アカウントなし。分析なし。間に私たちのサーバーもありません。</span></div></li>
       </ul>
