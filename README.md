@@ -13,7 +13,7 @@ Static HTML, CSS and one small script, served by GitHub Pages at the custom doma
 - `style.css`: shared styles. System fonts only; light and dark palettes as CSS variables. Chinese and
   Japanese pages add the system's CJK fonts through `:lang()`.
 - `theme.js`: the Light / Dark switch. It sets `data-theme` on `<html>` and remembers the choice in the
-  browser's localStorage. Without JavaScript the page is light, or dark when the system is. It also
+  browser's localStorage. Without JavaScript the page is light, or dark when the system is. It also switches the home page demo between Word and Whole sentence (Word without JavaScript), and
   closes the language menu (a plain `<details>`, which works without JavaScript) on an outside click or Escape.
 - `images/`: App Store screenshots made with public-domain sample pages (resized, metadata removed) and
   the app icon at 48, 64, 96, 192 and 512 px plus the 180 px apple-touch-icon.

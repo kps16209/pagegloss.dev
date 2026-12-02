@@ -1,6 +1,7 @@
 /* Light / Dark switch. Without this script the page is light, or dark when the system is.
    A choice is kept in this browser only (localStorage); nothing is sent anywhere.
-   It also closes an open language menu on a click elsewhere or Escape. */
+   It also closes an open language menu on a click elsewhere or Escape, and switches the home page's
+   demo between Word and Whole sentence (without this script the demo shows Word). */
 (function () {
   var root = document.documentElement;
   var KEY = 'pagegloss-theme';
@@ -52,6 +53,22 @@
         menus[j].querySelector('summary').focus();
       }
     });
+    // The demo's Word / Whole sentence switch: it shows one view of the panel and marks the sentence on the page.
+    var demo = document.querySelector('.demo');
+    if (demo) {
+      var scopes = demo.querySelectorAll('.segc button');
+      var show = function (scope) {
+        for (var k = 0; k < scopes.length; k++) {
+          scopes[k].setAttribute('aria-pressed', String(scopes[k].getAttribute('data-scope') === scope));
+        }
+        var views = demo.querySelectorAll('[data-view]');
+        for (var v = 0; v < views.length; v++) { views[v].hidden = views[v].getAttribute('data-view') !== scope; }
+        demo.classList.toggle('on-sentence', scope === 'sentence');
+      };
+      for (var k = 0; k < scopes.length; k++) {
+        scopes[k].addEventListener('click', function () { show(this.getAttribute('data-scope')); });
+      }
+    }
     try {
       var mq = window.matchMedia('(prefers-color-scheme: dark)');
       var onChange = function () { if (!saved()) { paint(); } };
