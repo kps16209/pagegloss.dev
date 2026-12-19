@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Pagegloss demo feed</title>
+  <subtitle>Short articles written for trying Pagegloss. Nothing here is from a publisher.</subtitle>
+  <link rel="alternate" type="text/html" href="https://pagegloss.dev/review-demo/"/>
+  <link rel="self" type="application/atom+xml" href="https://pagegloss.dev/review-demo/feed.xml"/>
+  <id>https://pagegloss.dev/review-demo/feed.xml</id>
+  <updated>2026-12-19T09:00:00Z</updated>
+  <entry>
+    <title>Five things to try in an article</title>
+    <link rel="alternate" type="text/html" href="https://pagegloss.dev/review-demo/reading/"/>
+    <id>https://pagegloss.dev/review-demo/reading/</id>
+    <published>2026-12-19T09:00:00Z</published>
+    <updated>2026-12-19T09:00:00Z</updated>
+    <author><name>Pagegloss</name></author>
+    <summary>A short tour of what you can do while you read.</summary>
+    <content type="html">&lt;p&gt;This article was written for people who are trying Pagegloss for the first time. Nothing here needs an account, and you can stop at any point.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Look up a word.&lt;/strong&gt; Touch and hold a word that you would like to know, such as meander. A panel opens with its meaning in your own language, and the article stays where it was.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Translate the sentence.&lt;/strong&gt; Tap Whole sentence in the same panel. A word often means something different in its sentence, so it helps to see the two together.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Mark a passage.&lt;/strong&gt; Select a few words and choose a highlight colour. You can add a note of your own, typed or written with Apple Pencil.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Keep the article.&lt;/strong&gt; Save to library puts a copy on your iPad, together with your marks and notes, so that it is there when you have no connection.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Read the next one.&lt;/strong&gt; The other articles in this feed are short pieces about ordinary things. They use everyday English, with a few words that are worth looking up.&lt;/p&gt;&lt;p&gt;If something does not work as you expect, the support page of this site tells you how to write to us.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Why a river never runs straight</title>
+    <link rel="alternate" type="text/html" href="https://pagegloss.dev/review-demo/river/"/>
+    <id>https://pagegloss.dev/review-demo/river/</id>
+    <published>2026-12-18T09:00:00Z</published>
+    <updated>2026-12-18T09:00:00Z</updated>
+    <author><name>Pagegloss</name></author>
+    <summary>A small bend in a stream grows, year after year, until the river cuts through it.</summary>
+    <content type="html">&lt;p&gt;Look down at a river from a hill and you will rarely see a straight line. On flat ground the water winds from side to side in wide, lazy loops. Each loop is called a meander.&lt;/p&gt;&lt;p&gt;A meander begins with something small. A fallen tree, a patch of harder soil or a heap of stones pushes the water a little to one side. From then on the two banks are no longer treated alike.&lt;/p&gt;&lt;p&gt;On the outside of the bend the water has further to go, and it moves faster. It scrapes at the bank and carries the loose earth away. On the inside the water is slow. It can no longer hold its load of sand, so the sand settles and builds a gentle beach.&lt;/p&gt;&lt;p&gt;Year after year, one bank retreats while the other grows. The bend becomes wider, and the river becomes longer without arriving anywhere new.&lt;/p&gt;&lt;p&gt;In the end, two bends may almost touch. Then a single flood can break through the narrow neck of land between them. The river takes the shorter way, and the old loop is left behind as a quiet, curved lake.&lt;/p&gt;&lt;p&gt;You can watch the same thing on a small scale. Pour a thin stream of water down a tray of wet sand, put one pebble in its path, and wait.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>The bench outside the bakery</title>
+    <link rel="alternate" type="text/html" href="https://pagegloss.dev/review-demo/bench/"/>
+    <id>https://pagegloss.dev/review-demo/bench/</id>
+    <published>2026-12-17T09:00:00Z</published>
+    <updated>2026-12-17T09:00:00Z</updated>
+    <author><name>Pagegloss</name></author>
+    <summary>A very short story about a seat that nobody owned.</summary>
+    <content type="html">&lt;p&gt;Nobody could remember who had put the bench there. It stood outside the bakery, under the only tree in the street, and its paint had worn away in two places where people always sat.&lt;/p&gt;&lt;p&gt;Early in the morning it belonged to the postman, who rested his bag on it and ate a warm roll before the first deliveries. By nine it belonged to two sisters who disagreed about everything except the time they met.&lt;/p&gt;&lt;p&gt;One winter the bench disappeared. The baker said that the council had taken it. The council said that it had never owned a bench. For a week people stood beside the tree, a little lost, holding their rolls.&lt;/p&gt;&lt;p&gt;Then, on the Sunday, it came back. Someone had mended the broken leg and painted the wood dark green. There was no note. There was only a smell of fresh paint and, on one end, a small pencil mark where a carpenter had measured twice.&lt;/p&gt;&lt;p&gt;The sisters argued about who had done it. The postman said nothing at all. He put down his bag, quite gently, and the baker noticed that there was green paint on his sleeve.&lt;/p&gt;</content>
+  </entry>
+</feed>

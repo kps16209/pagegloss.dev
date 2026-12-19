@@ -6,6 +6,9 @@ Static HTML, CSS and one small script, served by GitHub Pages at the custom doma
 - `index.html`: home page.
 - `support/index.html`: support page (`/support/`).
 - `privacy/index.html`: privacy policy (`/privacy/`).
+- `review-demo/`: two demo feeds (`feed.xml`, `summary.xml`) and their articles, for Apple's App Review. English only,
+  `noindex`, and left out of the sitemap and the menus on purpose. An article's text is in its page and, for `feed.xml`,
+  in the feed too: change both.
 - `zh-hant/`, `zh-hans/`, `ja/`: the same three pages in Traditional Chinese, Simplified Chinese and
   Japanese, with the same structure and pictures. Every page sets `lang`, lists all four versions as
   `hreflang` alternates (English is `x-default`), and has a language menu in the top bar. When English
